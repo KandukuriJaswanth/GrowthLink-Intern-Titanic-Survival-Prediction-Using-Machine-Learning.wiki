@@ -2,9 +2,7 @@ Welcome to the GrowthLink-Intern-Titanic-Survival-Prediction-Using-Machine-Learn
 ![](https://www.google.com/imgres?q=Titanic%20ship&imgurl=https%3A%2F%2Fimages.nationalgeographic.org%2Fimage%2Fupload%2Fv1638882458%2FEducationHub%2Fphotos%2Ftitanic-sinking.jpg&imgrefurl=https%3A%2F%2Feducation.nationalgeographic.org%2Fresource%2Ftitanic-sinks%2F&docid=7oE6jAi5fk2j-M&tbnid=sTHnHaSJrFdf8M&vet=12ahUKEwjp2frzuJuMAxXwka8BHXiqApEQM3oECGQQAA..i&w=990&h=742&hcb=2&ved=2ahUKEwjp2frzuJuMAxXwka8BHXiqApEQM3oECGQQAA)
 # **Introduction**
 The tragic sinking of the RMS Titanic in 1912 has long been a subject of analysis and intrigue. Leveraging modern machine learning techniques, we can delve into the passenger data to predict survival outcomes based on various features. This project aims to build a robust classification model to forecast passenger survival, utilizing a comprehensive dataset that includes attributes such as age, gender, ticket class, fare, and cabin information.​
-[GitHub](https://github.com/rubydamodar/Titanic-Survival-Prediction)
-
-Project Overview
+[Project Overview
 
 The primary objective is to develop a machine learning model that accurately predicts whether a passenger survived the Titanic disaster. The dataset encompasses a variety of features:​
 
